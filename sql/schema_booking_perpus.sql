@@ -9,11 +9,6 @@
 
 CREATE EXTENSION IF NOT EXISTS btree_gist;
 
-DROP TABLE IF EXISTS booking_ruangan CASCADE;
-DROP TABLE IF EXISTS petugas_perpus CASCADE;
-DROP TABLE IF EXISTS mahasiswa CASCADE;
-DROP TABLE IF EXISTS ruangan_perpus CASCADE;
-
 CREATE TABLE ruangan_perpus (
     kode_ruangan     VARCHAR(20)  PRIMARY KEY,
     nama_ruangan     VARCHAR(100) NOT NULL,
